@@ -12,7 +12,7 @@
 
 *MENTOR*: NEELA SANTOSH
 
-Machine Learning Model Implementation – Spam Detection
+Machine Learning Model Implementation  Spam Detection
 This project is developed as part of the internship program and focuses on implementing a machine learning model using Python and Scikit-learn to classify messages as spam or non spam. The goal of this task is to demonstrate how predictive models can be built, trained, and evaluated using real world data.
 
 The system uses a dataset containing SMS messages labeled either as spam or normal messages. The program begins by loading the dataset and preparing it for training. Since machine learning models cannot understand raw text directly, the messages are converted into numerical form using TF-IDF vectorization. This technique transforms text into numbers based on word importance, allowing the model to recognize patterns in messages.
